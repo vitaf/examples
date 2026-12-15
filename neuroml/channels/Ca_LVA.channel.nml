@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<neuroml xmlns="http://www.neuroml.org/schema/neuroml2">
+    <ionChannelHH id="Ca_LVA" species="ca" conductance="10pS">
+        <gateHHrates id="m" instances="2">
+            <forwardRate type="HHExpLinearRate" rate="0.1per_ms" midpoint="-56mV" scale="10mV"/>
+            <reverseRate type="HHExpRate" rate="0.02per_ms" midpoint="-80mV" scale="-18mV"/>
+        </gateHHrates>
+        <gateHHrates id="h" instances="1">
+            <forwardRate type="HHExpRate" rate="0.005per_ms" midpoint="-80mV" scale="-10mV"/>
+            <reverseRate type="HHSigmoidRate" rate="0.2per_ms" midpoint="-40mV" scale="5mV"/>
+        </gateHHrates>
+    </ionChannelHH>
+</neuroml>
